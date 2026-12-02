@@ -53,23 +53,11 @@ https://xykt-fix.github.io/Y77.m3u8
 #EXTINF:-1 tvg-id="CGTN.cn@SD" group-title="内地央视" tvg-name="CGTN 英语 (1080p)",CGTN 英语 (1080p)
 https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8
 #EXTINF:-1 tvg-id="CGTN.cn@SD" group-title="内地央视" tvg-name="CGTN 英语 (1080p)",CGTN 英语 (1080p)
-https://english-livebkali.cgtn.com/live/encgtn.m3u8
-#EXTINF:-1 tvg-id="CGTN.cn@SD" group-title="内地央视" tvg-name="CGTN 英语 (1080p)",CGTN 英语 (1080p)
 https://hlspackager.akamaized.net/live/DB/CGTN_ENGLISH/HLS/CGTN_ENGLISH.m3u8
-#EXTINF:-1 tvg-id="CGTNArabic.cn@SD" group-title="内地央视" tvg-name="CGTN Arabic (1080p)",CGTN Arabic (1080p)
-https://arabic-liveali.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8
 #EXTINF:-1 tvg-id="CGTNDocumentary.cn@SD" group-title="内地央视" tvg-name="CGTN 纪录 (1080p)",CGTN 纪录 (1080p)
 https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8
 #EXTINF:-1 tvg-id="CGTNDocumentary.cn@SD" group-title="内地央视" tvg-name="CGTN 纪录 (1080p)",CGTN 纪录 (1080p)
 https://hlspackager.akamaized.net/live/DB/CGTN_DOCUMENTARY/HLS/CGTN_DOCUMENTARY.m3u8
-#EXTINF:-1 tvg-id="CGTNFrench.cn@SD" group-title="内地央视" tvg-name="CGTN French (1080p)",CGTN French (1080p)
-https://francais-liveali.cgtn.com/hls/LSvev95OuFZtKLc6CeKEFYXj220802LSTeV6PO0Ut9r71Uq3k5goCA220802cd/playlist.m3u8
-#EXTINF:-1 tvg-id="CGTNGlobalBiz.cn@SD" group-title="内地央视" tvg-name="CGTN Global Biz (1080p)",CGTN Global Biz (1080p)
-https://fastlive.cctvplus.com/out/v1/2b3d8a0c805d437f9dc85b764c2ac599/index.m3u8
-#EXTINF:-1 tvg-id="CGTNRussian.cn@SD" group-title="内地央视" tvg-name="CGTN Russian (1080p)",CGTN Russian (1080p)
-https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8
-#EXTINF:-1 tvg-id="CGTNSpanish.cn@SD" group-title="内地央视" tvg-name="CGTN Spanish (1080p)",CGTN Spanish (1080p)
-https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8
 #EXTINF:-1 tvg-id="CNDFilmMiddleSchoolChannel.cn@SD" group-title="内地央视" tvg-name="CND Film Middle School Channel",CND Film Middle School Channel
 http://live2.rxip.sc96655.com/live/zxs_4000.m3u8?A=&E=&K=&P=&S=&U=
 #EXTINF:-1 tvg-id="CNDFilmMiddleSchoolChannel.cn@SD" group-title="内地央视" tvg-name="CND Film Middle School Channel",CND Film Middle School Channel
@@ -78,12 +66,8 @@ http://live-play.zxstv.com.cn/zhongxuesheng/zhongxuesheng.m3u8
 http://113.64.146.48:1688/hls/4/index.m3u8
 #EXTINF:-1 tvg-id="ChifengComprehensiveNewsChanel.cn@SD" group-title="内地央视" tvg-name="Chifeng Comprehensive News Chanel",Chifeng Comprehensive News Chanel
 http://play1-qk.nmtv.cn/live/1735546697341033.m3u8
-#EXTINF:-1 tvg-id="ChinaTravel.cn@SD" group-title="内地央视" tvg-name="China Travel (1080p)",China Travel (1080p)
-https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8
 #EXTINF:-1 tvg-id="ChuxiongNewsChannel.cn@SD" group-title="内地央视" tvg-name="Chuxiong News Channel [Not 24/7]",Chuxiong News Channel [Not 24/7]
 http://hwapi.yntv.net/ew265l/848y54.m3u8
-#EXTINF:-1 tvg-id="DiscoveringChina.cn@SD" group-title="内地央视" tvg-name="Discovering China (1080p)",Discovering China (1080p)
-https://fastlive.cctvplus.com/out/v1/8442c3bfd4c64a3984389328f6087879/index.m3u8
 #EXTINF:-1 tvg-id="DongguanComprehensiveNewsChannel.cn@SD" group-title="内地央视" tvg-name="Dongguan Comprehensive News Channel",Dongguan Comprehensive News Channel
 http://stream.sun0769.com/dgrtv1/mp4tv1_1500.flv
 #EXTINF:-1 tvg-id="DongguanComprehensiveNewsChannel.cn@SD" group-title="内地央视" tvg-name="Dongguan Comprehensive News Channel",Dongguan Comprehensive News Channel
@@ -498,8 +482,6 @@ https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CG
 http://seb.sason.top/sc/hsxw_fhd.m3u8
 #EXTINF:-1 tvg-id="CelestialMovies.hk@SD" group-title="港澳台" tvg-name="Celestial Movies (576i)",Celestial Movies (576i)
 http://103.58.160.157:8278/720-CELESTIALMOVIES/playlist.m3u8
-#EXTINF:-1 tvg-id="DaAi2.tw@SD" group-title="港澳台" tvg-name="DaAi 2 (1080p)",DaAi 2 (1080p)
-http://nmk.ioapk.com:5050/4gtv-live106/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryAsiaTaiwan.tw@SD" group-title="港澳台" tvg-name="Discovery Asia Taiwan (1080p)",Discovery Asia Taiwan (1080p)
 http://125.227.210.55:1004/VideoInput/play.ts
 #EXTINF:-1 tvg-id="EBCFinancialNews.tw@SD" group-title="港澳台" tvg-name="EBC Financial News (東森財經新聞台) (1080p) [Not 24/7]",EBC Financial News (東森財經新聞台) (1080p) [Not 24/7]
@@ -524,8 +506,6 @@ https://hoytv-live-stream.hoy.tv/ch78/index-fhd.m3u8
 http://103.172.187.30:12000/stream/mytv/null-1/master.m3u8
 #EXTINF:-1 tvg-id="KIX.hk@SD" group-title="港澳台" tvg-name="KIX (1080p)",KIX (1080p)
 https://freem3u.xyz/api/live/play.m3u8?vid=9901
-#EXTINF:-1 tvg-id="MOMOTV.tw@SD" group-title="港澳台" tvg-name="MOMO TV (1080p)",MOMO TV (1080p)
-http://nmk.ioapk.com:5050/4gtv-live107/index.m3u8
 #EXTINF:-1 tvg-id="MeiAhMovieChannel.hk@SD" group-title="港澳台" tvg-name="Mei Ah Movie Channel (1080p)",Mei Ah Movie Channel (1080p)
 http://103.172.187.30:12000/stream/mytv/null-2/master.m3u8
 #EXTINF:-1 tvg-id="MeiAhMovieChannel.hk@SD" group-title="港澳台" tvg-name="Mei Ah Movie Channel (1080p)",Mei Ah Movie Channel (1080p)
