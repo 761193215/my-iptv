@@ -50,6 +50,8 @@ https://live.eac-news.com/CCTV/streams/cctv6.m3u8
 http://192.151.150.154/live/cctv8k.m3u8
 #EXTINF:-1 tvg-id="CCTV9.cn@SD" group-title="内地央视" tvg-name="CCTV-9 纪录 (576i)",CCTV-9 纪录 (576i)
 https://xykt-fix.github.io/Y77.m3u8
+#EXTINF:-1 tvg-id="CETV3.cn@SD" group-title="内地央视" tvg-name="CETV-3",CETV-3
+http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="CGTN.cn@SD" group-title="内地央视" tvg-name="CGTN 英语 (1080p)",CGTN 英语 (1080p)
 https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8
 #EXTINF:-1 tvg-id="CGTN.cn@SD" group-title="内地央视" tvg-name="CGTN 英语 (1080p)",CGTN 英语 (1080p)
@@ -98,6 +100,8 @@ https://stream.hrbtv.net/yspd/playlist.m3u8
 https://event.pull.hebtv.com/live/live101.m3u8
 #EXTINF:-1 tvg-id="HunanEconomyChannel.cn@SD" group-title="内地央视" tvg-name="Hunan Economy Channel",Hunan Economy Channel
 https://p8.vzan.com/slowlive/415983998730568937/live.m3u8
+#EXTINF:-1 tvg-id="HunanEntertainmentChannel.cn@SD" group-title="内地央视" tvg-name="Hunan Entertainment Channel",Hunan Entertainment Channel
+http://192.151.150.154/live/hnyl.m3u8
 #EXTINF:-1 tvg-id="HunanTV.cn@SD" group-title="内地央视" tvg-name="Hunan TV (2160p)",Hunan TV (2160p)
 http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
 #EXTINF:-1 tvg-id="JiangsuPublicNewsChannel.cn@SD" group-title="内地央视" tvg-name="Jiangsu Public & News Channel",Jiangsu Public & News Channel
