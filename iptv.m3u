@@ -594,3 +594,5 @@ https://live.knou.ac.kr/knou1/live1/playlist.m3u8
 https://vod.ikbc.co.kr/KBCTV/tv/playlist.m3u8
 #EXTINF:-1 tvg-id="HLDGDTV.kr@SD" group-title="韩国" tvg-name="SBS KNN (1080p) [Not 24/7]",SBS KNN (1080p) [Not 24/7]
 https://stream1.knn.co.kr/hls/9ly4534y7dm2xfa123r2_tv/index.m3u8
+#EXTINF:-1 tvg-id="WBCTV.kr@SD" group-title="韩国" tvg-name="WBC TV (1080p)",WBC TV (1080p)
+https://hls.midibus.kinxcdn.com/live/ch_19b36d47/19b81079d4dfc4f7/playlist.m3u8
