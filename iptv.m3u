@@ -502,6 +502,8 @@ http://103.172.187.30:12000/stream/mytv/null-11/master.m3u8
 https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8
 #EXTINF:-1 tvg-id="CTSNews.tw@SD" group-title="港澳台" tvg-name="CTS News (華視新聞資訊) [Geo-blocked]",CTS News (華視新聞資訊) [Geo-blocked]
 http://seb.sason.top/sc/hsxw_fhd.m3u8
+#EXTINF:-1 tvg-id="CTiEntertainment.tw@SD" group-title="港澳台" tvg-name="CTi Entertainment",CTi Entertainment
+http://70.39.201.210/gatt/?id=gat%3A%3Acti-yule
 #EXTINF:-1 tvg-id="CelestialMovies.hk@SD" group-title="港澳台" tvg-name="Celestial Movies (576i)",Celestial Movies (576i)
 http://103.58.160.157:8278/720-CELESTIALMOVIES/playlist.m3u8
 #EXTINF:-1 tvg-id="DiscoveryAsiaTaiwan.tw@SD" group-title="港澳台" tvg-name="Discovery Asia Taiwan (1080p)",Discovery Asia Taiwan (1080p)
@@ -510,10 +512,20 @@ http://125.227.210.55:1004/VideoInput/play.ts
 http://seb.sason.top/sc/dscjxw_fhd.m3u8
 #EXTINF:-1 tvg-id="EBCForeignMovie.tw@SD" group-title="港澳台" tvg-name="EBC Foreign Movie",EBC Foreign Movie
 http://111.59.139.85:11888/tsfile/live/1217_1.m3u8?key=txiptv
+#EXTINF:-1 tvg-id="EBCMovie.tw@SD" group-title="港澳台" tvg-name="EBC Movie",EBC Movie
+http://70.39.201.210/gatt/?id=gat%3A%3Aebc-movie
 #EXTINF:-1 tvg-id="EBCNews.tw@SD" group-title="港澳台" tvg-name="EBC News (東森新聞台) (1080p) [Not 24/7]",EBC News (東森新聞台) (1080p) [Not 24/7]
 http://seb.sason.top/sc/dsxw_fhd.m3u8
+#EXTINF:-1 tvg-id="EBCVariety.tw@SD" group-title="港澳台" tvg-name="EBC Variety",EBC Variety
+http://70.39.201.210/gatt/?id=gat%3A%3Aebc-metro
 #EXTINF:-1 tvg-id="GoldenJade.hk@SD" group-title="港澳台" tvg-name="Golden Jade (1080p)",Golden Jade (1080p)
 http://103.172.187.30:12000/stream/mytv/null-12/master.m3u8
+#EXTINF:-1 tvg-id="HOY76.hk@SD" group-title="港澳台" tvg-name="HOY 76",HOY 76
+http://70.39.201.210/gatt/?id=gat%3A%3Ahoy76
+#EXTINF:-1 tvg-id="HOY77.hk@SD" group-title="港澳台" tvg-name="HOY 77",HOY 77
+http://70.39.201.210/gatt/?id=gat%3A%3Ahoy77
+#EXTINF:-1 tvg-id="HOY78.hk@SD" group-title="港澳台" tvg-name="HOY 78",HOY 78
+http://70.39.201.210/gatt/?id=gat%3A%3Ahoy78
 #EXTINF:-1 tvg-id="HOYInfotainment.hk@HD" group-title="港澳台" tvg-name="HOY 资讯 (1080p) [Geo-blocked]",HOY 资讯 (1080p) [Geo-blocked]
 https://hoytv-live-stream.hoy.tv/ch78/index.m3u8
 #EXTINF:-1 tvg-id="HongKongInternationalBusinessChannel.hk@SD" group-title="港澳台" tvg-name="HOY International Business Channel (1080p) [Geo-blocked]",HOY International Business Channel (1080p) [Geo-blocked]
@@ -564,8 +576,26 @@ https://tvp22.sky4k.top/index1.php
 http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
 #EXTINF:-1 tvg-id="TVBSNews.tw@SD" group-title="港澳台" tvg-name="TVBS News (TVBS新聞台) [Geo-blocked]",TVBS News (TVBS新聞台) [Geo-blocked]
 http://seb.sason.top/sc/tvbsxw_fhd.m3u8
+#EXTINF:-1 tvg-id="VideolandDrama.tw@SD" group-title="港澳台" tvg-name="Videoland Drama",Videoland Drama
+http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-drama
+#EXTINF:-1 tvg-id="VideolandMaxTV.tw@SD" group-title="港澳台" tvg-name="Videoland Max TV",Videoland Max TV
+http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-yule
+#EXTINF:-1 tvg-id="VideolandMovie.tw@SD" group-title="港澳台" tvg-name="Videoland Movie",Videoland Movie
+http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-movie
+#EXTINF:-1 tvg-id="VideolandSports.tw@SD" group-title="港澳台" tvg-name="Videoland Sports",Videoland Sports
+http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-sport
+#EXTINF:-1 tvg-id="ViuTV.hk@SD" group-title="港澳台" tvg-name="ViuTV",ViuTV
+http://70.39.201.210/gatt/?id=gat%3A%3Aviutv
 #EXTINF:-1 tvg-id="ViuTV.hk@SD" group-title="港澳台" tvg-name="ViuTV (1080i)",ViuTV (1080i)
 http://php.jdshipin.com/TVOD/iptv.php?id=viutv
+#EXTINF:-1 tvg-id="ViuTVsix.hk@SD" group-title="港澳台" tvg-name="ViuTVsix",ViuTVsix
+http://70.39.201.210/gatt/?id=gat%3A%3Aviutv6
+#EXTINF:-1 tvg-id="nowBaoguMovies.hk@SD" group-title="港澳台" tvg-name="now Baogu Movies",now Baogu Movies
+http://70.39.201.210/gatt/?id=gat%3A%3Anow-baogu-y
+#EXTINF:-1 tvg-id="nowBaoguSuperstars.hk@SD" group-title="港澳台" tvg-name="now Baogu Superstars",now Baogu Superstars
+http://70.39.201.210/gatt/?id=gat%3A%3Anow-superstars-y
+#EXTINF:-1 tvg-id="nowChineseDramaChannel.hk@SD" group-title="港澳台" tvg-name="now Chinese Drama Channel",now Chinese Drama Channel
+http://70.39.201.210/gatt/?id=gat%3A%3Anow-chinese-drama
 #EXTINF:-1 tvg-id="ArirangTV.kr@Korea" group-title="韩国" tvg-name="Arirang TV Korea (1080p)",Arirang TV Korea (1080p)
 https://amdlive-ch04-ctnd-com.akamaized.net/arirang_4ch/smil:arirang_4ch.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ArirangTV.kr@UN" group-title="韩国" tvg-name="Arirang TV UN (1080p)",Arirang TV UN (1080p)
